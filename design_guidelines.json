@@ -1,0 +1,76 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury)",
+  "color_palette": {
+    "background": {
+      "base": "#050505",
+      "surface": "#111111",
+      "glass": "rgba(5, 5, 5, 0.65)"
+    },
+    "text": {
+      "primary": "#F8F8F6",
+      "secondary": "#A1A1AA",
+      "accent": "#D4AF37"
+    },
+    "border": {
+      "subtle": "rgba(255,255,255,0.05)",
+      "strong": "rgba(212,175,55,0.2)"
+    },
+    "brand": {
+      "gold": "#D4AF37",
+      "navy": "#1A2B4C",
+      "wheat": "#E8D5B5"
+    }
+  },
+  "typography": {
+    "heading_font": "Cormorant Garamond",
+    "body_font": "Manrope",
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl tracking-tighter font-serif font-light leading-none",
+      "h2": "text-4xl md:text-5xl tracking-tight font-serif font-light",
+      "h3": "text-2xl md:text-3xl tracking-tight font-serif",
+      "body": "text-base font-sans leading-relaxed text-zinc-400",
+      "overline": "text-xs font-sans tracking-[0.2em] uppercase text-[#D4AF37]"
+    },
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap"
+  },
+  "media_urls": {
+    "logo": "https://customer-assets.emergentagent.com/job_2ef84392-0bc1-4489-a462-9936c8b24471/artifacts/3wqugvra_logo.jpg",
+    "hero_background": "https://customer-assets.emergentagent.com/job_2ef84392-0bc1-4489-a462-9936c8b24471/artifacts/uiat7b4f_1.jpg",
+    "about_image_1": "https://customer-assets.emergentagent.com/job_2ef84392-0bc1-4489-a462-9936c8b24471/artifacts/oc1486ze_3.jpg",
+    "about_image_2": "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "menu_event_flyer": "https://customer-assets.emergentagent.com/job_2ef84392-0bc1-4489-a462-9936c8b24471/artifacts/wuwd90li_menu%208%20maggio.jpg",
+    "menu_pizza_bg": "https://images.pexels.com/photos/12096782/pexels-photo-12096782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  },
+  "layout_spacing": {
+    "section_padding": "py-24 md:py-32 lg:py-48",
+    "container_max": "max-w-7xl mx-auto px-6 md:px-12",
+    "bento_gap": "gap-8 md:gap-12",
+    "glassmorphism_surface": "backdrop-blur-xl bg-[#050505]/60 border border-white/5 shadow-[0_8px_32px_rgba(0,0,0,0.4)]"
+  },
+  "interactions": {
+    "scroll": "Mandatory to use lenis for smooth scrolling.",
+    "hover": "Subtle scale up (scale-105) for images, text color shift to gold, border highlight on cards.",
+    "parallax": "Use Framer Motion to map scrollYProgress to Y translation for background images.",
+    "marquee": "Use react-fast-marquee for slow, continuous background text (e.g., 'SAPORE & SAPORI') in section transitions, text-outline styling."
+  },
+  "components": {
+    "navigation": "Sticky, glassmorphic header (z-50) with logo, anchor links, and a solid 'Prenota' CTA button.",
+    "hero": "Full height (min-h-[90vh]). Background image (hero_background) with heavy gradient overlay (`bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent`). Massive typography anchored bottom-left. Parallax scroll.",
+    "chi_siamo": "Bento 'Tetris' Layout. Asymmetrical image grid overlapping text blocks. Include a small badge '4.8 ⭐ su Google'.",
+    "menu": "Split into 3 sections (Pizze, Piatti del Giorno, Dolci). Use minimalist text lists instead of heavy cards. Emphasize ingredients.",
+    "special_event": "Full-width banner with Mexican Menu flyer, neon/vibrant accents to differentiate it from the Italian theme, indicating it's a one-off special.",
+    "reservation_form": "Smart form (Date, Time, Persons, Occasion, Notes). Housed inside a glassmorphic card over a dark, out-of-focus background. Use customized Shadcn inputs with dark styling.",
+    "footer": "Massive typography 'Sapore & Sapori', Google Maps embed, Address (Via San Gottardo 25, Vezia), Contact info, and floating WhatsApp CTA fixed to bottom right."
+  },
+  "testing": "All interactive elements must include a data-testid attribute in kebab-case format.",
+  "instructions_to_main_agent": [
+    "Use framer-motion and react-fast-marquee to build the 'dynamic and fluid' aesthetic requested by the user.",
+    "Use standard Tailwind classes but extend colors in tailwind.config.js using the hex codes provided.",
+    "Do NOT use standard Shadcn cards for everything; use raw divs with the 'glassmorphism_surface' class for a premium feel.",
+    "For the reservation form, build a comprehensive, functional layout using HTML/Tailwind over standard Shadcn if Shadcn feels too 'dashboard-like'.",
+    "Do not use generic fonts. Import Cormorant Garamond and Manrope.",
+    "The hero image MUST be visible. Overlay should be dark at the bottom and top but allow the center image to show clearly.",
+    "Ensure all text has a minimum contrast ratio of 4.5:1."
+  ]
+}
